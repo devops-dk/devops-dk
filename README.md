@@ -1,18 +1,27 @@
 <!-- https://github.com/devops-dk/devops-dk -->
 # Hi, I'm Dalker Villasboas 👋
 
-### Systems Analyst | Cloud & DevOps Engineer
+### Systems Analyst | Cloud & DevOps Specialist in Training
 
-With over 6 years of solid experience in systems analysis, software development lifecycle, and architecture, I am currently specializing in cloud infrastructure automation and modern DevOps practices. My background allows me to bridge the gap between stable systems engineering and agile cloud architectures, driving scalability, security, and high availability.
+With over 6 years of solid experience in systems analysis, software engineering, and business process automation, I am currently scaling my expertise into Cloud Infrastructure and DevOps architectures. My background allows me to bridge the gap between stable systems engineering and modern agile cloud infrastructure.
 
 ---
 
-### 🛠️ Core Tech Stack & Expertise
+### 🚀 Current Focus & Learning Path (2026)
 
-* **Cloud Infrastructure:** AWS (VPC, EC2, S3, IAM, EKS, Route53)
-* **Infrastructure as Code (IaC):** Terraform (Modular & Multi-environment)
-* **CI/CD & Automation:** GitHub Actions, GitLab CI, Automated Testing Pipelines
-* **Containers & Orchestration:** Docker, Kubernetes (K8s Manifests, Microservices)
+* 🎓 **Education:** Completing B.S. in Commercial Management (Jan 2027) | Upcoming Post-Graduation in DevOps.
+* 🛠️ **Hands-on Labs:** Actively building multi-environment AWS infrastructures using Terraform, Docker, and CI/CD pipelines.
+* 🎯 **Certification Target (H2 2026):** Preparing for AWS Certified Cloud Practitioner / Solutions Architect & Associate-level DevOps certifications.
+
+---
+
+### 🛠️ Core Tech Stack & Tools
+
+* **Cloud Infrastructure:** AWS (VPC, EC2, S3, IAM Core)
+* **Infrastructure as Code (IaC):** Terraform (Modular Architecture)
+* **CI/CD & Automation:** GitHub Actions (Automated Testing & Linting Pipelines)
+* **Containers:** Docker (Containerization of microservices)
+* **Systems & Logic:** Python, JavaScript, and Enterprise Software Systems
 
 ---
 
@@ -27,8 +36,8 @@ With over 6 years of solid experience in systems analysis, software development 
 
 ### 📬 Connect with me
 
-Let's discuss cloud architecture, automation pipelines, or technical efficiency.
+Let's discuss technical efficiency, cloud architecture, or automation pipelines.
 
-* **LinkedIn:** [linkedin.com/in/your-profile-url](https://www.linkedin.com) *(Edite este link depois com o seu perfil)*
+* **LinkedIn:** [linkedin.com/in/dalker-villasboas](https://www.linkedin.com/in/dalker-villasboas)
 * **Email:** [dalkervb@gmail.com](mailto:dalkervb@gmail.com)
-* **Location:** São Paulo, Brazil (Available for remote opportunities across Europe / Spain)
+* **Location:** São Paulo, Brazil (Open for global remote alignment)
